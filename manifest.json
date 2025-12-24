@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Cookie2RSSHub",
+  "version": "1.0.0",
+  "description": "One-click export social media cookies to RSSHub .env format",
+  "permissions": [
+    "cookies",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.bilibili.com/*",
+    "*://*.weibo.com/*",
+    "*://*.zhihu.com/*",
+    "*://*.douban.com/*",
+    "*://*.e-hentai.org/*",
+    "*://*.instagram.com/*",
+    "*://*.twitter.com/*",
+    "*://*.x.com/*",
+    "*://*.nga.cn/*",
+    "*://*.ngabbs.com/*",
+    "*://*.miyoushe.com/*",
+    "*://*.hoyolab.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Export RSSHub Cookies"
+  }
+}
